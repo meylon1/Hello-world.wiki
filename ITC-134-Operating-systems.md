@@ -1,4 +1,4 @@
-`cvbnxvb`#  ITC-134
+#  ITC-134
 Operating systems
 
 Melat beyene
