@@ -9,7 +9,7 @@ GitHub is a code repository service and version control system used for sharing 
 GitHub is useful because it have a version control where you can keep your code clean and well maintained; also as you work on project you can look back to the history of the project and make changes. Beside this GitHub is useful for publishing project, any user can download, edit, modify and install it and customize it if any user want to make it open source. The other thing is collaboration; developers can collaborate as a team and help one another by sharing ideas and other things.
 GitHub is highly recommended repository service because of its functionality
  For example
-•	its speed
-•	it’s easy to use
-•	it’s easy to edit a project 
-•	It’s easy to access any projects because it’s widely used. 
+* 	its speed
+* 	it’s easy to use
+* 	it’s easy to edit a project 
+* 	It’s easy to access any projects because it’s widely used. 
