@@ -3,7 +3,7 @@
 Melat beyene
 1/12/2016
 Nicole bade
-Note 1- File Systems
+* Note 1- File Systems
 * File system is used to control stored data on a computer.
 * The most important purpose of a file system is to manage user data.  
 * C: \has access to everything or admin.
