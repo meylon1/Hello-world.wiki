@@ -9,6 +9,8 @@ history of operating systems
 |1970's 8-bit processors emerged|
 |1980's small computers were created for home purposes e.g. apple, Atari and others|
 |1981 Xerox introduce star office operating system|
+|1983 January 19 Apple Lisa office system first graphical interface was created|
+|1984 apple release system 1.4|
 
 
 | Internet |
