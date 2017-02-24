@@ -14,7 +14,7 @@ history of operating systems
 
 
 | Internet |
-:-------------:|  
+|:-------------:|  
 | 1957 batch processing was developed and October 4th the first unmanned satellite was sent|
 | 1958 February the united states founded DARPA( Defense advance research project agency) to help the satellite secure|
 | 1966 ARPANET (IMP SUBNET)|
